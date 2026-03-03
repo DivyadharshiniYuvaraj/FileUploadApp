@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/FileUploadApp/static/css/main.60812610.css",
+    "main.js": "/FileUploadApp/static/js/main.1f2b3e85.js",
+    "index.html": "/FileUploadApp/index.html",
+    "main.60812610.css.map": "/FileUploadApp/static/css/main.60812610.css.map",
+    "main.1f2b3e85.js.map": "/FileUploadApp/static/js/main.1f2b3e85.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.60812610.css",
+    "static/js/main.1f2b3e85.js"
+  ]
+}
